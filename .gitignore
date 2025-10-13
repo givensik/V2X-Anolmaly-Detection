@@ -1,0 +1,15 @@
+/V2AIX_Data/*
+/VeReMi_Data/*
+/VeReMi_Exetention_Data/*
+/Veremi_extension
+/test/*
+/report
+*.csv
+*.json
+*.pth
+*.pkl
+*.npy
+*.pt
+*.pyc
+*.html
+*.ipynb
